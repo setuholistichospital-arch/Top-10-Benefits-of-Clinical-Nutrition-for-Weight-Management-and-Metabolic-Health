@@ -174,10 +174,3 @@ appropriate to your health needs. Speak with a qualified clinician or
 nutrition professional before making major dietary changes, especially
 if you have a medical condition or take regular medication.
 
-------------------------------------------------------------------------
-
-*Medical disclaimer: This article is for general information only and is
-not a substitute for individual medical or dietetic advice. Results vary
-between individuals. Do not stop or change prescribed medicines, begin
-restrictive diets or take supplements to manage a medical condition
-without consulting your healthcare professional.*
