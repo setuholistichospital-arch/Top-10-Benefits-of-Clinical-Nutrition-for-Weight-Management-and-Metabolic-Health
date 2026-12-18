@@ -16,9 +16,6 @@ metabolic wellbeing. It also introduces the work of **Vivek Nanda**,
 Lifestyle Medicine Physician and Founder & Director at SETU Holistic
 Hospital.
 
-This is general educational information, not a personal diet
-prescription or a guarantee of weight loss or disease reversal.
-
 ## What is clinical nutrition?
 
 Clinical nutrition is the use of nutrition assessment and tailored
